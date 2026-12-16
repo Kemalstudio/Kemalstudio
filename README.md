@@ -24,7 +24,7 @@ I build web and mobile applications and deploy and maintain them on my own Linux
 ## Infrastructure I run
 
 - **VPS:** Hostinger (Germany) and Oracle Cloud Free Tier — Ubuntu, Nginx, Docker, SSL
-- **VPN:** self-hosted VLESS + Reality with the 3x-ui panel
+- **VPN:**
 - **DNS & CDN:** Cloudflare, domain and DNS management
 - **Home lab:** VirtualBox network with an Ubuntu Server acting as router/NAT gateway and a Kali Linux machine on an isolated internal network
 
